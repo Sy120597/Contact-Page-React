@@ -1,0 +1,49 @@
+.primary_btn,
+.isOutline_btn {
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Primary */
+
+.primary_btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+}
+
+.primary_btn:hover {
+  background-color: #333;
+}
+
+/* Outline */
+
+.isOutline_btn {
+  background: transparent;
+  border: 1.5px solid #000;
+  color: #000;
+}
+
+.isOutline_btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+  .primary_btn,
+  .isOutline_btn {
+    width: 100%;
+    font-size: 13px;
+    padding: 10px;
+  }
+}

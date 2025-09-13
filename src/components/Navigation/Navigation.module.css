@@ -1,0 +1,56 @@
+.navigation {
+  position: sticky;   /* keeps nav on top when scrolling */
+  top: 0;
+  z-index: 1000;      /* ensures it stays above other content */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 60px;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+
+.logo img {
+  height: 45px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+ul li {
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+ul li:hover {
+  color: #000;
+  border-bottom: 2px solid #000;
+}
+
+/* .active {
+  color: #000;
+  border-bottom: 2px solid #000;
+} */
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navigation {
+    flex-direction: column;
+    padding: 12px 20px;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+}
